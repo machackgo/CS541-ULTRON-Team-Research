@@ -7,8 +7,8 @@ WPI CS/DS 541 Deep Learning, Fall 2026 (Prof. Murai) · Team ULTRON
 |---|---|
 | **Authors** | **Mohammed Mubashir Uddin Faraz** (team lead, 27B track) · **Mina Fahmy** (4B track) · **Janhavi Gajanan Belnekar** (0.6B and 1.7B tracks) · **Sandhia Maheshwari** (distillation-efficiency track) |
 | **Final report** | Submitted to the course (co-authored; not redistributed here). The public 27B reports are in [`mubashir_27b/reports/`](mubashir_27b/reports/) |
-| **27B code (public)** | [github.com/machackgo/ULTRON-VERLX](https://github.com/machackgo/ULTRON-VERLX) |
-| **Models** | [Model inventory](#8-models) · [Hugging Face collection](https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termination-aware-distillation) |
+| **27B code (public)** | [`mubashir_27b/`](mubashir_27b/): the full public 27B code, a superset of the original release [ULTRON-VERLX](https://github.com/machackgo/ULTRON-VERLX) that the report cites |
+| **Models** | [Models and downloads](#models-and-downloads-hugging-face) · [Model inventory](#8-models) · [Hugging Face collection](https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termination-aware-distillation) |
 | **Artifact index** | [`PUBLICATION_AND_ARTIFACT_INVENTORY.md`](PUBLICATION_AND_ARTIFACT_INVENTORY.md): every code, model, report and record, its location and visibility, and instructor access to private material · [`mubashir_27b/ARTIFACT_CLASSIFICATION.md`](mubashir_27b/ARTIFACT_CLASSIFICATION.md): which 27B research files are public or private, and why |
 | **This repository** | Curated team submission snapshot with a fresh history, imported from the earlier public release [CS541-ULTRON-Final-Project](https://github.com/machackgo/CS541-ULTRON-Final-Project) @ `d5b07c6` ([`PROVENANCE.md`](PROVENANCE.md)). Public research release: the complete 27B implementation (Apache-2.0), team documentation, and every member's findings with credit. Teammates' code is **linked** to their own repositories, not copied, until they choose a licence |
 
@@ -21,6 +21,34 @@ WPI CS/DS 541 Deep Learning, Fall 2026 (Prof. Murai) · Team ULTRON
 | ⚡ | **Sandhia Maheshwari** | Distillation efficiency | Data preparation and licence screening, teacher-generated distillation, generation-efficiency study | [@Sandhia21](https://github.com/Sandhia21) |
 
 The research is the work of these four students. Full credit, with each member's original repository, is in [`CONTRIBUTORS.md`](CONTRIBUTORS.md).
+
+## Models and downloads (Hugging Face)
+**Collection: [ULTRON / VERL-X: termination-aware distillation](https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termination-aware-distillation).** These are LoRA adapters for `Qwen/Qwen3.8-27B` (4-bit NF4). All are downloadable without an account except the gated checkpoints.
+
+| Model | What it is | Revision used in the report |
+|---|---|---|
+| [**ULTRON-27B-S**](https://huggingface.co/MOHDMUBASHIR/ULTRON-27B-S) | Verified self-training, seed pairs 0–2, step 295 | `d3243120` |
+| [**ULTRON-27B-D1**](https://huggingface.co/MOHDMUBASHIR/ULTRON-27B-D1) | Teacher distillation (0.75 CE + 0.25 bucketed KL), seed pairs 0–1 | `fad7f105` |
+| [**ULTRON-27B-D2**](https://huggingface.co/MOHDMUBASHIR/ULTRON-27B-D2) | D2-pilot (`</think>` CE weight × 4/3), with its resumable checkpoint | `f5e4cd27` |
+| [ULTRON-Pilot-Models](https://huggingface.co/MOHDMUBASHIR/ULTRON-Pilot-Models) | Pilot and engineering runs (engineering evidence, not study results) | – |
+| [ULTRON-27B-Intermediate-Adapters](https://huggingface.co/MOHDMUBASHIR/ULTRON-27B-Intermediate-Adapters) | 41 intermediate-step adapters | – |
+| [ULTRON-Intermediate-Checkpoints](https://huggingface.co/MOHDMUBASHIR/ULTRON-Intermediate-Checkpoints) | 43 optimizer checkpoints (pickles; **gated**, request access) | – |
+
+Download commands, licences and the status of teammates' models: [`MODEL_RELEASES.md`](MODEL_RELEASES.md).
+
+## Documentation map
+| Document | Contents |
+|---|---|
+| [`REPORT_ARTIFACT_MAP.md`](REPORT_ARTIFACT_MAP.md) | **For reviewers:** each result in the final report, with its code, data, result file, model and access level |
+| [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md) | Every experiment and its status (completed, withdrawn, not completed, planned) |
+| [`docs/RESULTS.md`](docs/RESULTS.md) | Result tables with their verification level |
+| [`docs/METHODS.md`](docs/METHODS.md) | Methods and hyperparameters |
+| [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) | What runs where, with commands and hardware |
+| [`docs/DATASETS.md`](docs/DATASETS.md) | Benchmarks and generated data, with licences and provenance |
+| [`MODEL_RELEASES.md`](MODEL_RELEASES.md) | Hugging Face releases and download commands |
+| [`PUBLICATION_AUDIT.md`](PUBLICATION_AUDIT.md) | Every artifact as PUBLIC, PRIVATE-ACCESSIBLE, RESTRICTED or MISSING |
+| [`PUBLICATION_AND_ARTIFACT_INVENTORY.md`](PUBLICATION_AND_ARTIFACT_INVENTORY.md) | Location and visibility of every repository and archive; instructor access |
+| [`CONTRIBUTORS.md`](CONTRIBUTORS.md) · [`PROVENANCE.md`](PROVENANCE.md) · [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | Credits, origin of this snapshot, licences |
 
 > **Read this first.** All results are **exploratory**.
 > - The registered confirmatory evaluation (K = 2) was **not completed**, so no hypothesis was tested confirmatorily.

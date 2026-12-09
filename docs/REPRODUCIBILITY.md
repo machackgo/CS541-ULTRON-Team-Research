@@ -12,7 +12,7 @@ No GPU training or evaluation was launched for this submission.
 |---|---|---|
 | 27B Stage 1 harness | `python -m unittest discover -s tests -t .` | 289 tests, OK (12 skipped) |
 | 27B toy method demo | `python -m unittest discover -s examples/termination_kd_demo` | 11 tests, OK |
-| 27B distillation library | `cd verlx && python -m unittest discover -s tests` | 340 tests, OK (1 skipped) |
+| 27B distillation library | `cd verlx && python -m unittest discover -s tests` | 501 tests, OK (1 skipped) |
 | Sandhia unit tests | `python -m unittest discover -s distillation/tests -t distillation/tests` | 40 of 42 pass here. The 2 errors need review-data files kept in her repository; all 42 pass on her full repository at the pinned commit. |
 | Janhavi and Mina scripts | Python syntax parse of all `.py` files and of the notebook's code cells | All parse |
 | Mina saved outputs | Count `natural` in `results/*_evaluation*.jsonl` | T0 5, S 5, D1 8, D2 50, matching her metrics files |

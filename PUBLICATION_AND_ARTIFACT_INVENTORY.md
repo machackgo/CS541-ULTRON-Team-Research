@@ -33,7 +33,7 @@ Collection: https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termin
 | ultron-archive-models | (empty) | 0 | — | Private | — | Unused |
 
 - **Base models are not re-uploaded.** Student: `Qwen/Qwen3.8-27B` @`1d4bf0f2`. Teacher: `Qwen/Qwen3.8-Flash-Next-FP8` @`236dfdf2`. Load the base model, then apply an adapter (see each model card).
-- **Teammates' models:** none on Hugging Face yet. They will be linked when the authors publish them.
+- **Teammates' models:** none on Hugging Face yet. Mina Fahmy's 4B S, D1 and revised-D2 adapters were shared with the team lead, and are published only with her permission. The 0.6B/1.7B adapters were not provided. The distilled efficiency-pilot model remains on the course cluster.
 
 ## 3. Reports and results
 | Artifact | Location | Visibility |

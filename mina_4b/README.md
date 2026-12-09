@@ -24,7 +24,7 @@
 
 `compare_final.py` wrote `results/final_tasks.json` (the 50 shared tasks) and fixed the shared evaluation protocol that Janhavi's track reuses. It was first used for an earlier development comparison. The other scripts (`first_run.py`, `compare_v1_development.py`, `compare_v2.py`, `compare_models.py`, `generate_teacher*.py`, `train_lora*.py`, `closure_metrics.py`) are her earlier development steps.
 
-## Results (counts of 50; `results/T0_S_D1_metrics.json`, `results/D2_revised_metrics.json`)
+## Results (counts of 50; `results/T0_S_D1_metrics.json` and `results/d2_revised_evaluation.jsonl` in her repository; the summary `D2_revised_metrics.json` is in her shared package)
 | Arm | Natural | U | F | Premature | Gap |
 |---|---:|---:|---:|---:|---:|
 | T0 | 5 | 2 | 36 | 3 | 34 |
