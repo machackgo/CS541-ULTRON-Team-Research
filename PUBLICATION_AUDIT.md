@@ -38,7 +38,7 @@ Experiment-by-experiment detail: [`REPORT_ARTIFACT_MAP.md`](REPORT_ARTIFACT_MAP.
 | 27B intermediate optimizer checkpoints (79 GB, pickles) | Faraz | PUBLIC, gated (manual approval) | Hugging Face |
 | K = 2 run records and adapters | Faraz | RESTRICTED | Private Hugging Face archive |
 | Research run-record archive | Faraz | PRIVATE (owner) | Private Hugging Face archive. Contains environment files, so it is not publishable as a whole |
-| 4B S, D1 and revised-D2 adapters (about 126 MB each) | Fahmy | PRIVATE (awaiting the author's permission) | Her shared package |
+| 4B S, D1 and revised-D2 adapters (about 130 MB each) | Fahmy | PRIVATE (awaiting the author's permission) | Her shared package |
 | 0.6B/1.7B adapters | Belnekar | MISSING | Not provided |
 | Distilled Qwen2.5-Coder-1.5B | Maheshwari | Not released | Course cluster |
 

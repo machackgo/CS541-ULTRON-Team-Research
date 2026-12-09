@@ -51,6 +51,6 @@ The model cards give the exact loading code: NF4 double quantisation, BF16 compu
 ## 5. Teammates' models
 | Track | Author | Status |
 |---|---|---|
-| 4B S, D1 and revised-D2 adapters (LoRA r 16 on `Qwen/Qwen3-4B-Thinking-2507`) | Mina Fahmy | **Not published yet.** The author shared the adapters with the team lead (about 126 MB each). They are published only with her permission, on her own account or in this collection, as she prefers |
+| 4B S, D1 and revised-D2 adapters (LoRA r 16 on `Qwen/Qwen3-4B-Thinking-2507`) | Mina Fahmy | **Not published yet.** The author shared the adapters with the team lead (about 130 MB each). They are published only with her permission, on her own account or in this collection, as she prefers |
 | 0.6B and 1.7B adapters | Janhavi Gajanan Belnekar | Not available to the team. Her counts are as reported |
 | Distilled Qwen2.5-Coder-1.5B (efficiency pilot) | Sandhia Maheshwari | On the course cluster; not released |
