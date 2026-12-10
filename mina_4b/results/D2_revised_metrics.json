@@ -1,0 +1,15 @@
+{
+  "arm": "D2_revised",
+  "evaluation_problems": 50,
+  "natural": 50,
+  "U": 31,
+  "F": 31,
+  "closure_gap": 0,
+  "premature": 19,
+  "adapter": "results/D2_revised_adapter_2595255",
+  "protocol_changes": {
+    "candidate_spacing": 64,
+    "probability_floor": null
+  },
+  "grading": "First complete Python fenced block; supplied tests; 3-second timeout"
+}

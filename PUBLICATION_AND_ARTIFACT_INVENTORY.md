@@ -10,10 +10,10 @@ Where every research artifact of the ULTRON / VERL-X project lives, who can acce
 | Held-out confirmation pool (342 files), seed commitment, held-out selection procedure, K = 2 records and checkpoints manifest, authorization (signing) log | private research repository | **Restricted** (not shared, even privately) | Sealed evaluation and custody material. Disclosed here by category only |
 | Stage 1 baseline harness | [`mubashir_27b/ultron_eval/`](mubashir_27b/ultron_eval/) | Public | The AIE-1.0 benchmark tasks and Stage 2A/2B tooling stay private (benchmark integrity) |
 | Research planning: proposal, technical design, memos | private repositories `ULTRON-Research` and `ULTRON-DOCUMENTATION` | Private: academic submission on request | Superseded plans and internal notes |
-| Mina Fahmy: 4B code and saved outputs | [her repository](https://github.com/minakfahmy/verl-x-termination-distillation); documentation in [`mina_4b/`](mina_4b/) | Her repo is public, with no licence yet | Full copy in the private team repository and the Canvas ZIP |
-| Janhavi G. Belnekar: 0.6B/1.7B code | course code package; documentation in [`janhavi_0.6b_1.7b/`](janhavi_0.6b_1.7b/) | Private: academic submission | Full copy in the private team repository and the Canvas ZIP |
-| Sandhia Maheshwari: efficiency-pilot code | [her repository](https://github.com/Sandhia21/d1); documentation in [`sandhia_d1/`](sandhia_d1/) | Her repo is public, with no licence yet | Full copy in the private team repository and the Canvas ZIP |
-| Complete team repository (all four tracks' code, history) | `machackgo/CS541-ULTRON-Final-Project-Private` | **Private: academic submission** | Snapshot in the Canvas ZIP |
+| Mina Fahmy: 4B code, saved outputs and results | [`mina_4b/`](mina_4b/) (from [her repository](https://github.com/minakfahmy/verl-x-termination-distillation) and her shared packages) | Public, with her permission; no licence | Adapter weights await her confirmation |
+| Janhavi G. Belnekar: 0.6B/1.7B code | [`janhavi_0.6b_1.7b/`](janhavi_0.6b_1.7b/) (her code package) | Public, with her permission; no licence | Raw outputs and adapters were not provided |
+| Sandhia Maheshwari: efficiency-pilot code, tests and results | [`sandhia_d1/`](sandhia_d1/) (from [her repository](https://github.com/Sandhia21/d1)) | Public, with her permission; no licence | Training data and dataset-review records stay in her repository (third-party content) |
+| Complete team repository (all four tracks' code, history) | `machackgo/CS541-ULTRON-Final-Project-Private` | **Private: academic submission** | Earlier snapshot of all four tracks; superseded by this public repository |
 | Planned work: RL (GRPO/RLVR, RLAIF), adaptive FAST/THINK/DEEP routing, agentic inference | design notes only (private) | — | **Not implemented as experiments.** Small development pilots only; listed as future work |
 
 ## 2. Models (Hugging Face)
@@ -38,14 +38,12 @@ Collection: https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termin
 ## 3. Reports and results
 | Artifact | Location | Visibility |
 |---|---|---|
-| Final report (co-authored, 4 pages + appendices A–K, including the AI-use disclosure in Appendix K) | Canvas submission; private team repository | Course / private |
+| Final report (co-authored, 4 pages + appendices A–K, including the AI-use disclosure in Appendix K) | Submitted to the course; private team repository | Course / private |
 | Exploratory 27B report and the public intermediate report | [`mubashir_27b/reports/`](mubashir_27b/reports/) | Public |
 | Per-track results with verification levels | [README §6](README.md#6-results), [`docs/RESULTS.md`](docs/RESULTS.md) | Public |
 
 ## 4. Instructor access to private material
-1. **Canvas ZIP:**
-   - the final report;
-   - the complete team implementation (all four tracks);
-   - the private academic copy of the 27B research code: everything except restricted items, with one personal identifier redacted.
-2. **GitHub:** read access to `machackgo/CS541-ULTRON-Final-Project-Private`, granted on request. The owner runs `gh api -X PUT repos/machackgo/CS541-ULTRON-Final-Project-Private/collaborators/<instructor-github-username> -f permission=pull`.
-3. **Hugging Face private archives:** shared on request through a temporary private organization or a direct file transfer. Restricted K = 2 custody material is excluded.
+1. **Public:** all four members' code and results are in this repository. The 27B adapters are on Hugging Face.
+2. **Sent directly on request:** the private academic copy of the 27B research code. It has everything except restricted items, with one personal identifier redacted.
+3. **GitHub:** read access to `machackgo/CS541-ULTRON-Final-Project-Private`, granted on request. The owner runs `gh api -X PUT repos/machackgo/CS541-ULTRON-Final-Project-Private/collaborators/<instructor-github-username> -f permission=pull`.
+4. **Hugging Face private archives:** shared on request through a temporary private organization or a direct file transfer. Restricted K = 2 custody material is excluded.

@@ -11,12 +11,12 @@ Experiment-by-experiment detail: [`REPORT_ARTIFACT_MAP.md`](REPORT_ARTIFACT_MAP.
 ## Code
 | Artifact | Owner | Status | Location | Note |
 |---|---|---|---|---|
-| 27B library: teacher streaming, FP8, score store, bucketed KL, trainer (with schema-5 diagnostics), checkpointing, sandbox, graders, harness, statistics, pilot and benchmark tools, 37 job scripts, 57 test modules | Faraz | PUBLIC | `mubashir_27b/` (217 Python files; 806 CPU tests pass) | Apache-2.0 |
+| 27B library: teacher streaming, FP8, score store, bucketed KL, trainer (with schema-5 diagnostics), checkpointing, sandbox, graders, harness, statistics, pilot and benchmark tools, job scripts, 57 test modules | Faraz | PUBLIC | `mubashir_27b/` (218 Python files; 806 CPU tests pass) | Apache-2.0 |
 | 27B training and teacher-scoring workflow: open launchers `kd_train_open.py`, `kd_teacher_open.py`, frozen hyperparameters, job templates | Faraz | PUBLIC | [`mubashir_27b/TRAINING_27B.md`](mubashir_27b/TRAINING_27B.md) | Reproduces the run identity of the released S, D1 and D2-pilot adapters. Leaves out the registered study's protocol gates |
 | 27B protocol modules, original study launchers (`kd_train`, `kd_teacher*`, `kd_research`, `kd_pilot`, `kd_eval`, …), D2-pilot arm wrapper, 83+ internal test modules | Faraz | PRIVATE-ACCESSIBLE | Private 27B academic package; private research repository | They hold registered-rule digests. Publication possible after the registered study is formally closed ([`mubashir_27b/ARTIFACT_CLASSIFICATION.md`](mubashir_27b/ARTIFACT_CLASSIFICATION.md)) |
-| 4B code (23 Python scripts) | Fahmy | PUBLIC (no licence; linked) | [Mina's repository](https://github.com/minakfahmy/verl-x-termination-distillation) | Copy into this repository awaits her licence and consent |
-| 0.6B/1.7B code (`turing_term.py`, `turing_d2.py`, Part 1 notebook, re-grade tool) | Belnekar | PRIVATE-ACCESSIBLE | Private team repository | Publication awaits her consent and licence |
-| Efficiency-pilot code (data preparation, licence screening, teacher generation, training, inference, comparison; 10 test modules) | Maheshwari | PUBLIC (no licence; linked) | [Sandhia's repository](https://github.com/Sandhia21/d1) | Copy into this repository awaits her licence and consent |
+| 4B code (23 Python scripts) | Fahmy | PUBLIC (with permission; no licence) | [`mina_4b/`](mina_4b/) | Byte-identical to her repository @ `1921e0e` |
+| 0.6B/1.7B code (`turing_term.py`, `turing_d2.py`, Part 1 script and notebook, re-grade tool, her README) | Belnekar | PUBLIC (with permission; no licence) | [`janhavi_0.6b_1.7b/`](janhavi_0.6b_1.7b/) | Byte-identical to her code package |
+| Efficiency-pilot code (data preparation, licence screening, teacher generation, training, inference, comparison; 10 test modules) and run documentation | Maheshwari | PUBLIC (with permission; no licence) | [`sandhia_d1/`](sandhia_d1/) | Code byte-identical to her repository @ `2390332`; cluster username masked in 9 documents |
 
 ## Results and records
 | Artifact | Owner | Status | Location |
@@ -24,10 +24,12 @@ Experiment-by-experiment detail: [`REPORT_ARTIFACT_MAP.md`](REPORT_ARTIFACT_MAP.
 | Final report | team | Submitted to the course | Co-authored, so it is published only with all four authors' agreement |
 | Public 27B exploratory report and intermediate report | Faraz / team | PUBLIC | `mubashir_27b/reports/` |
 | 27B training rows, teacher score stores, per-task grade files, training logs, calibration traces, job records | Faraz | PRIVATE-ACCESSIBLE | Private 27B academic package and the training cluster. Grade files are verdict-bearing records under the signed authorization log |
-| 4B per-problem outputs, training rows, D2 audit | Fahmy | PUBLIC (no licence; linked) | `results/` in her repository |
-| 4B summary metrics for revised D2, probe candidates, teacher-score tensors, training logs | Fahmy | PRIVATE-ACCESSIBLE | Her shared package (with the team lead). Publication awaits her permission |
+| 4B per-problem outputs, training rows, D2 audit | Fahmy | PUBLIC | [`mina_4b/results/`](mina_4b/results/) |
+| 4B revised-D2 summary metrics, D2 selection and probe candidates, training logs, adapter configs and run manifests | Fahmy | PUBLIC | [`mina_4b/results/`](mina_4b/results/), from her shared packages (home path masked in the logs) |
+| 4B teacher-score tensors (`*.pt`) | Fahmy | Not published | Pickle files |
 | 0.6B/1.7B raw outputs | Belnekar | **MISSING** | Not provided to the team. Counts are as reported |
-| Efficiency-pilot metrics and paired comparison | Maheshwari | PUBLIC (no licence; linked) | `evaluation/s_vs_d1/` in her repository |
+| Efficiency-pilot metrics and paired comparison | Maheshwari | PUBLIC | [`sandhia_d1/evaluation/s_vs_d1/`](sandhia_d1/evaluation/s_vs_d1/) |
+| Efficiency-pilot training data and dataset-review records | Maheshwari | PUBLIC in her repository only | Built from third-party CodeSearchNet code under mixed licences, so not redistributed here |
 | Efficiency-pilot correctness scores | Maheshwari | **MISSING (never measured)** | A stated limitation |
 | Registered K = 2 evaluation | Faraz | **RESTRICTED / not completed** | No result exists |
 
@@ -48,4 +50,4 @@ Experiment-by-experiment detail: [`REPORT_ARTIFACT_MAP.md`](REPORT_ARTIFACT_MAP.
 - **Restricted material:** none present. No held-out pool, K = 2 record, signing log, seed commitment, credential, checkpoint or weight file is in this repository.
 - **Tests:** 806 CPU tests pass (Stage 1 289, toy demo 11, distillation library 506; 13 skipped).
 - **Links:** every relative link resolves. The GitHub and Hugging Face URLs used here, including the report's cited model revisions, return HTTP 200 anonymously, except the gated checkpoints repository (401, by design).
-- **Teammates' rights:** no teammate code or weights are redistributed here.
+- **Teammates' rights:** teammates' code is published with their permission, as reported by the team lead. No teammate model weights are published. Mina's adapters await her confirmation for weights.

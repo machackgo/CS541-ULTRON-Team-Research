@@ -10,37 +10,39 @@ WPI CS/DS 541 Deep Learning, Fall 2026 (Prof. Murai) · Team ULTRON
 | **27B code (public)** | [`mubashir_27b/`](mubashir_27b/): the public 27B code, including the training and teacher-scoring workflow ([`TRAINING_27B.md`](mubashir_27b/TRAINING_27B.md)); a superset of the original release [ULTRON-VERLX](https://github.com/machackgo/ULTRON-VERLX) that the report cites |
 | **Models** | [Models and downloads](#models-and-downloads-hugging-face) · [Model inventory](#8-models) · [Hugging Face collection](https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termination-aware-distillation) |
 | **Artifact index** | [`PUBLICATION_AND_ARTIFACT_INVENTORY.md`](PUBLICATION_AND_ARTIFACT_INVENTORY.md): every code, model, report and record, its location and visibility, and instructor access to private material · [`mubashir_27b/ARTIFACT_CLASSIFICATION.md`](mubashir_27b/ARTIFACT_CLASSIFICATION.md): which 27B research files are public or private, and why |
-| **This repository** | Curated team submission snapshot with a fresh history, imported from the earlier public release [CS541-ULTRON-Final-Project](https://github.com/machackgo/CS541-ULTRON-Final-Project) @ `d5b07c6` ([`PROVENANCE.md`](PROVENANCE.md)). Public research release: the public 27B implementation (Apache-2.0), team documentation, and every member's findings with credit. Teammates' code is **linked** to their own repositories, not copied, until they choose a licence |
+| **This repository** | Curated team submission snapshot with a fresh history, imported from the earlier public release [CS541-ULTRON-Final-Project](https://github.com/machackgo/CS541-ULTRON-Final-Project) @ `d5b07c6` ([`PROVENANCE.md`](PROVENANCE.md)). Public research release: the public 27B implementation (Apache-2.0), team documentation, and every member's findings with credit. All four members' code, published with each author's permission |
 
-## FOR CS541 GRADING — COMPLETE PROJECT ARTIFACTS
+## CS541 FINAL PROJECT — COMPLETE TEAM CODE AND MODELS
 
-**Start here:** [`REPORT_ARTIFACT_MAP.md`](REPORT_ARTIFACT_MAP.md) maps every result in the final report to its code, data, result file and model, with links. Everything below opens without logging in, unless it is marked otherwise.
+**For grading.** [`REPORT_ARTIFACT_MAP.md`](REPORT_ARTIFACT_MAP.md) links every result in the final report to its code, data, result file and model. All four members' code is in this repository. Everything here opens without logging in.
 
-| What | Where | Access |
-|---|---|---|
-| **This repository** (canonical) | <https://github.com/machackgo/CS541-ULTRON-Team-Research> | Public |
-| **Models** | [Hugging Face collection](https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termination-aware-distillation) · [`MODEL_RELEASES.md`](MODEL_RELEASES.md) (exact revisions and direct file links) | Public; one checkpoint archive is gated |
-| **27B code** (Mohammed Mubashir Uddin Faraz) | [`mubashir_27b/`](mubashir_27b/): distillation library, trainer, teacher scoring, evaluation harness, grader, sandbox, statistics, tests | Public (Apache-2.0) |
-| **27B training and teacher-scoring workflow** | [`mubashir_27b/TRAINING_27B.md`](mubashir_27b/TRAINING_27B.md): the open launchers [`kd_train_open.py`](mubashir_27b/verlx/tools/kd_train_open.py) and [`kd_teacher_open.py`](mubashir_27b/verlx/tools/kd_teacher_open.py), the [frozen hyperparameters](mubashir_27b/verlx/configs/research/research_hparams.json) and the job templates. They reproduce the run identity of each released adapter | Public |
-| **4B code and results** (Mina Fahmy) | [minakfahmy/verl-x-termination-distillation, branch `4b-termination-distillation_Mina_Fahmy`](https://github.com/minakfahmy/verl-x-termination-distillation/tree/4b-termination-distillation_Mina_Fahmy): 23 Python scripts and 9 result files. The [`mina_4b/`](mina_4b/) folder here holds only documentation | Public (author's repository). Her 3 adapters: not published yet; awaiting her permission |
-| **Efficiency-pilot code and results** (Sandhia Maheshwari) | [Sandhia21/d1](https://github.com/Sandhia21/d1): pipeline, tests, [`evaluation/s_vs_d1/`](https://github.com/Sandhia21/d1/tree/main/evaluation/s_vs_d1). The [`sandhia_d1/`](sandhia_d1/) folder here holds only documentation | Public (author's repository). Her trained model: on the course cluster, not released. Code correctness was never measured |
-| **0.6B / 1.7B code** (Janhavi Gajanan Belnekar) | Her code package is in the private team repository. The [`janhavi_0.6b_1.7b/`](janhavi_0.6b_1.7b/) folder here holds only documentation | Private: on request (below). Her raw outputs and adapters were never provided, so her numbers are **as reported by the author** |
-| **Results and evidence** | [`docs/RESULTS.md`](docs/RESULTS.md) · [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md) · public 27B reports in [`mubashir_27b/reports/`](mubashir_27b/reports/) | Public |
-| **Tests** | 806 CPU tests: Stage 1 harness 289, toy demo 11, distillation library 506. Commands: [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) | Public |
+| Researcher | Model size | Source code | Training / evaluation entry points | Results | Hugging Face | Reproducibility |
+|---|---|---|---|---|---|---|
+| **Mohammed Mubashir Uddin Faraz** (team lead) | 27B (`Qwen3.8-27B`, 4-bit QLoRA) | [`mubashir_27b/`](mubashir_27b/) · guide [`TRAINING_27B.md`](mubashir_27b/TRAINING_27B.md) | Teacher scoring [`kd_teacher_open.py`](mubashir_27b/verlx/tools/kd_teacher_open.py); training [`kd_train_open.py`](mubashir_27b/verlx/tools/kd_train_open.py); generation [`kd_drive.py`](mubashir_27b/verlx/tools/kd_drive.py); grading [`kd_grade.py`](mubashir_27b/verlx/tools/kd_grade.py) | [`RESULTS_AND_STATUS.md`](mubashir_27b/docs/RESULTS_AND_STATUS.md), [exploratory report](mubashir_27b/reports/ULTRON_Exploratory_Report_public.pdf) | [S](https://huggingface.co/MOHDMUBASHIR/ULTRON-27B-S) · [D1](https://huggingface.co/MOHDMUBASHIR/ULTRON-27B-D1) · [D2-pilot](https://huggingface.co/MOHDMUBASHIR/ULTRON-27B-D2) · [pilots](https://huggingface.co/MOHDMUBASHIR/ULTRON-Pilot-Models) · [intermediate](https://huggingface.co/MOHDMUBASHIR/ULTRON-27B-Intermediate-Adapters) | 806 CPU tests run here. The released adapters' run identities are reproduced. GPU training needs 2 × A30 and the 173 GB teacher. Training rows are private (below) |
+| **Mina Fahmy** | 4B (`Qwen3-4B-Thinking-2507`; teacher `Qwen3-8B`) | [`mina_4b/`](mina_4b/): 23 Python scripts | [`train_s.py`](mina_4b/train_s.py), [`train_d1.py`](mina_4b/train_d1.py), [`train_d2.py`](mina_4b/train_d2.py); [`evaluate_s.py`](mina_4b/evaluate_s.py), [`evaluate_d1.py`](mina_4b/evaluate_d1.py), [`evaluate_d2.py`](mina_4b/evaluate_d2.py) | [`results/`](mina_4b/results/): [`T0_S_D1_metrics.json`](mina_4b/results/T0_S_D1_metrics.json), [`D2_revised_metrics.json`](mina_4b/results/D2_revised_metrics.json), per-problem outputs, training rows and logs | Not yet: her 3 adapters are ready, awaiting her confirmation for weights | Counts recompute from the saved per-problem outputs. Training needs one GPU |
+| **Janhavi Gajanan Belnekar** | 0.6B and 1.7B (`Qwen3-0.6B`, `Qwen3-1.7B`; teacher `Qwen3-8B`) | [`janhavi_0.6b_1.7b/`](janhavi_0.6b_1.7b/): her package with her own [README](janhavi_0.6b_1.7b/README.md) | [`turing_term.py`](janhavi_0.6b_1.7b/part2_termination/turing_term.py) (T0 → S → D1 → bootstrap), [`turing_d2.py`](janhavi_0.6b_1.7b/part2_termination/turing_d2.py); Part 1 [`turing_kd.py`](janhavi_0.6b_1.7b/part1_qwen25_coder/turing_kd.py) | Her README and the report (**as reported by the author**) | None: adapters not provided | Code: yes, one 24 GB GPU per run. Her raw outputs were not provided, so her numbers cannot be re-graded |
+| **Sandhia Maheshwari** | 1.5B (`Qwen2.5-Coder-1.5B`; teacher `Qwen2.5-Coder-7B`) | [`sandhia_d1/`](sandhia_d1/): pipeline, 10 test modules, run documentation | [`train.py`](sandhia_d1/distillation/train.py), [`teacher_generate.sbatch`](sandhia_d1/distillation/teacher_generate.sbatch), [`infer_distilled.sbatch`](sandhia_d1/distillation/infer_distilled.sbatch), [`evaluate_baseline.py`](sandhia_d1/baseline/evaluate_baseline.py), [`compare_smoke.py`](sandhia_d1/distillation/compare_smoke.py) | [`evaluation/s_vs_d1/`](sandhia_d1/evaluation/s_vs_d1/): [`metrics.json`](sandhia_d1/evaluation/s_vs_d1/metrics.json), [`comparison.csv`](sandhia_d1/evaluation/s_vs_d1/comparison.csv), [`report.md`](sandhia_d1/evaluation/s_vs_d1/report.md) | None: her model is on the course cluster | Unit tests: 40 of 42 here, 42 of 42 in her repository. Efficiency metrics are in the files above. **Code correctness was never measured** |
+
+**Models.** [Hugging Face collection](https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termination-aware-distillation) · [`MODEL_RELEASES.md`](MODEL_RELEASES.md), with exact revisions and direct file links.
+
+**Experiment status.** Completed: every experiment in the table above. Not completed: the registered K = 2 confirmatory evaluation, which has **no result**. Not measured: correctness in the efficiency pilot. The full list, including withdrawn and planned work, is in [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md).
+
+**Licences.** `mubashir_27b/` is Apache-2.0. The three teammates' directories are published with their authors' permission. They have no licence, so their authors keep copyright ([`CONTRIBUTORS.md`](CONTRIBUTORS.md)).
 
 **Private or restricted, and why**
 
 | Item | Why it is not public | Access |
 |---|---|---|
-| Original 27B study launchers and protocol modules | They encode digests of the registered K = 2 study's sealed decision rules, and that evaluation has not been run | On request |
+| Original 27B study launchers and protocol modules | They encode digests of the registered K = 2 study's sealed decision rules, and that evaluation has not been run. The open launchers above do the same training computation | On request |
 | 27B training rows, teacher score stores, training logs, dev task items, per-task grade files | Run records of the registered study; hidden tests | On request |
-| Janhavi's code package | Her consent to public redistribution is pending | On request |
-| Mina's adapters, Sandhia's model | Their authors' consent is pending | From the authors |
-| Held-out evaluation pool, K = 2 records, signing log | Sealed evaluation and custody material | Not shared. The K = 2 evaluation produced **no result** |
+| Mina's three 4B adapter weights | Weights were not covered by the code permission; her confirmation is pending | From the author |
+| Sandhia's trained model; her CodeSearchNet training data and dataset-review records | Model on the course cluster; data from third-party code under mixed licences (in her repository) | From the author |
+| Janhavi's raw outputs and adapters | Never provided to the team | Missing |
+| Held-out evaluation pool, K = 2 records, signing log | Sealed evaluation and custody material | Not shared |
 
-**Instructor access to private material.** Prof. Murai can ask the team lead, Mohammed Mubashir Uddin Faraz, through the course. Two routes:
-- read access to the private team repository `machackgo/CS541-ULTRON-Final-Project-Private`, which needs the instructor's GitHub username;
-- the private 27B academic package (original launchers, protocol modules, internal tests and run records, with restricted items removed), sent directly.
+**Instructor access to private material.** Prof. Murai can ask the team lead through the course. Two routes:
+- read access to the private team repository, which needs his GitHub username;
+- the private 27B academic package, sent directly.
 
 Full list: [`PUBLICATION_AUDIT.md`](PUBLICATION_AUDIT.md).
 
@@ -217,7 +219,7 @@ Code: [`mubashir_27b/`](mubashir_27b/) (full implementation) · upstream [ULTRON
 **Evaluation infrastructure.**
 - Apptainer sandbox with no network, no home directory, a seccomp deny-list and rlimits.
 - Write-once evaluation manifests, held-out isolation and pre-registered decision rules enforced in code.
-- 801 public CPU tests (Stage 1 289, toy demo 11, KD library 501), all passing.
+- 806 public CPU tests (Stage 1 289, toy demo 11, KD library 506), all passing.
 
 **Key finding: the teacher's stop signal is nearly binary.**
 - p(`</think>`) ≥ 0.999 at all 27 natural closes, but a median of 1.6 × 10⁻⁶ at the best earlier candidate.
@@ -400,12 +402,12 @@ Every table is one track. **Do not compare across tables.** Settings, models and
 The registered K = 2 evaluation of the 27B adapters was not completed, and their model cards report no outcome. Teammates' models will be linked from **their own** Hugging Face accounts if they publish them.
 
 ## 9. Reproducibility
-| Track | Code here | Can rerun from this repository |
+| Track | Code and where it is | Can rerun from public material |
 |---|---|---|
-| 27B | Trainer, losses, teacher streaming and scoring, grader, harness, pilot and benchmark tools, sanitized Slurm job scripts, 801 CPU tests | CPU tests: yes. Training and evaluation need A30-class GPUs, the 173 GB teacher and Slurm |
-| 4B | Training, scoring, D2 probing and evaluation scripts; per-problem saved outputs | Natural-stop counts recompute from the saved files. Training needs a GPU |
-| 1.7B / 0.6B | Full T0 → S → D1 → bootstrap pipeline; D2 script; re-grade tool; task file | Code only. One 24 GB GPU per run |
-| Efficiency | Data preparation, teacher generation, training, inference, comparison; 42 unit tests | Unit tests: yes (40 of 42 here). Correctness scoring was not run |
+| 27B | Trainer, losses, teacher streaming and scoring, grader, harness, pilot and benchmark tools, sanitized Slurm job scripts, open training and teacher-scoring launchers, 806 CPU tests | CPU tests: yes. Training and teacher scoring: yes, with the open launchers ([`TRAINING_27B.md`](mubashir_27b/TRAINING_27B.md)), A30-class GPUs, the 173 GB teacher and Slurm. The 295 training rows per arm are private (on request) |
+| 4B | Training, scoring, D2 probing and evaluation scripts; per-problem saved outputs, training rows, logs and metrics: [`mina_4b/`](mina_4b/) | Natural-stop and correctness counts recompute from the saved files. Training needs a GPU |
+| 1.7B / 0.6B | Full T0 → S → D1 → bootstrap pipeline; D2 script; re-grade tool; task file: [`janhavi_0.6b_1.7b/`](janhavi_0.6b_1.7b/) | Code: yes, one 24 GB GPU per run. Her raw outputs were not provided, so the reported counts cannot be re-graded |
+| Efficiency | Data preparation, teacher generation, training, inference, comparison; 42 unit tests; evaluation results: [`sandhia_d1/`](sandhia_d1/) | Unit tests: yes (40 of 42 here, 42 of 42 in her repository). Correctness scoring was not run |
 
 Commands and environments: [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md). Methods: [`docs/METHODS.md`](docs/METHODS.md). Verification levels: [`docs/RESULTS.md`](docs/RESULTS.md).
 
@@ -429,9 +431,9 @@ These are planned; none is completed:
 Authors' original commit histories are in their own repositories (linked above and in [`CONTRIBUTORS.md`](CONTRIBUTORS.md)). Each author's commits are in their own repository. Teammates are welcome to open pull requests here. No commit is attributed to anyone who did not make it.
 
 ## 12. Licensing, attribution and AI assistance
-- **This repository:** Apache-2.0 ([`LICENSE`](LICENSE)). It covers the 27B implementation in `mubashir_27b/` and the team documentation written by the team lead. Bundled third-party code is listed in `mubashir_27b/verlx/THIRD_PARTY_NOTICES.md`.
-- **Teammates' code is not copied here.** It lives in each author's own repository (linked in §5 and [`CONTRIBUTORS.md`](CONTRIBUTORS.md)). Those repositories do not yet declare a licence, so their authors keep all rights. Their findings are summarised here with attribution and their sources.
-- **Teammates' models** will be linked from their own Hugging Face accounts when they publish them. No teammate weights are redistributed.
+- **This repository:** Apache-2.0 ([`LICENSE`](LICENSE)) for the 27B implementation in `mubashir_27b/` and the team documentation written by the team lead. It does **not** cover `mina_4b/`, `janhavi_0.6b_1.7b/` or `sandhia_d1/`. Bundled third-party code is listed in `mubashir_27b/verlx/THIRD_PARTY_NOTICES.md`.
+- **Teammates' code** is in `mina_4b/`, `janhavi_0.6b_1.7b/` and `sandhia_d1/`, published with each author's permission. No licence has been chosen, so each author keeps copyright. Each directory's `PROVENANCE.md` records its source and any change.
+- **Teammates' models:** no teammate weights are published yet. Mina's three adapters await her confirmation for model weights ([`MODEL_RELEASES.md`](MODEL_RELEASES.md)).
 - **Data:** MBPP, MBPP+, CodeContests (CC-BY-4.0) and CodeSearchNet are public benchmarks under their own licences. No sealed or held-out evaluation material is included.
 - **AI assistance:**
   - AI coding assistants were used, under the team lead's direction and review, to develop the 27B code and to draft this documentation from the members' own code and reports.

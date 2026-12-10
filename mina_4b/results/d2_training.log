@@ -1,0 +1,143 @@
+srun: job 2595255 queued and waiting for resources
+srun: job 2595255 has been allocated resources
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 46/398 [00:00<00:00, 454.58it/s]Loading weights:  23%|██▎       | 92/398 [00:00<00:02, 139.25it/s]Loading weights:  29%|██▉       | 117/398 [00:00<00:02, 136.73it/s]Loading weights:  34%|███▍      | 137/398 [00:00<00:02, 122.65it/s]Loading weights:  38%|███▊      | 153/398 [00:01<00:01, 123.21it/s]Loading weights:  42%|████▏     | 168/398 [00:01<00:01, 116.86it/s]Loading weights:  45%|████▌     | 181/398 [00:01<00:01, 113.48it/s]Loading weights:  49%|████▊     | 194/398 [00:01<00:01, 110.05it/s]Loading weights:  52%|█████▏    | 206/398 [00:01<00:02, 83.69it/s] Loading weights:  57%|█████▋    | 227/398 [00:01<00:01, 106.62it/s]Loading weights:  61%|██████    | 243/398 [00:01<00:01, 115.17it/s]Loading weights:  65%|██████▍   | 257/398 [00:02<00:01, 113.36it/s]Loading weights:  68%|██████▊   | 270/398 [00:02<00:01, 92.67it/s] Loading weights:  73%|███████▎  | 289/398 [00:02<00:01, 104.09it/s]Loading weights:  76%|███████▌  | 303/398 [00:02<00:00, 96.64it/s] Loading weights:  80%|████████  | 320/398 [00:02<00:00, 100.84it/s]Loading weights:  83%|████████▎ | 331/398 [00:02<00:00, 96.28it/s] Loading weights:  88%|████████▊ | 351/398 [00:03<00:00, 112.75it/s]Loading weights:  91%|█████████ | 363/398 [00:03<00:00, 105.93it/s]Loading weights:  94%|█████████▍| 374/398 [00:03<00:00, 104.85it/s]Loading weights:  97%|█████████▋| 386/398 [00:03<00:00, 107.39it/s]Loading weights: 100%|██████████| 398/398 [00:03<00:00, 115.34it/s]
+/home/<user>/verlx/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py:3303: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.
+  warnings.warn(
+/home/<user>/verlx/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py:3195: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 33,030,144 || all params: 4,055,498,240 || trainable%: 0.8145
+CE=0.4130 KL=2.0275
+Step 1/66 | task 756 | revised D2 loss 0.8166
+CE=0.1227 KL=1.2448
+Step 2/66 | task 739 | revised D2 loss 0.4032
+CE=0.1931 KL=0.8778
+Step 3/66 | task 762 | revised D2 loss 0.3643
+CE=0.4969 KL=2.1481
+Step 4/66 | task 611 | revised D2 loss 0.9097
+CE=0.1768 KL=0.7332
+Step 5/66 | task 745 | revised D2 loss 0.3159
+CE=0.2786 KL=0.9543
+Step 6/66 | task 723 | revised D2 loss 0.4475
+CE=0.3082 KL=0.9319
+Step 7/66 | task 728 | revised D2 loss 0.4641
+CE=0.3475 KL=0.9686
+Step 8/66 | task 643 | revised D2 loss 0.5028
+CE=0.3098 KL=0.8150
+Step 9/66 | task 744 | revised D2 loss 0.4361
+CE=0.2739 KL=0.5158
+Step 10/66 | task 772 | revised D2 loss 0.3344
+CE=0.3357 KL=0.4464
+Step 11/66 | task 735 | revised D2 loss 0.3633
+CE=0.3732 KL=0.3980
+Step 12/66 | task 759 | revised D2 loss 0.3794
+CE=0.5397 KL=0.4245
+Step 13/66 | task 785 | revised D2 loss 0.5109
+CE=0.4236 KL=0.3541
+Step 14/66 | task 619 | revised D2 loss 0.4062
+CE=0.4787 KL=0.4792
+Step 15/66 | task 606 | revised D2 loss 0.4789
+CE=0.4953 KL=0.3969
+Step 16/66 | task 618 | revised D2 loss 0.4707
+CE=0.5541 KL=0.5194
+Step 17/66 | task 725 | revised D2 loss 0.5454
+CE=0.2843 KL=0.2558
+Step 18/66 | task 730 | revised D2 loss 0.2772
+CE=0.2687 KL=0.3602
+Step 19/66 | task 623 | revised D2 loss 0.2916
+CE=0.1751 KL=0.2132
+Step 20/66 | task 605 | revised D2 loss 0.1846
+CE=0.3008 KL=0.4618
+Step 21/66 | task 602 | revised D2 loss 0.3410
+CE=0.2393 KL=0.2217
+Step 22/66 | task 771 | revised D2 loss 0.2349
+CE=0.4400 KL=0.6104
+Step 23/66 | task 604 | revised D2 loss 0.4826
+CE=0.2030 KL=0.2529
+Step 24/66 | task 754 | revised D2 loss 0.2154
+CE=0.2789 KL=0.4468
+Step 25/66 | task 748 | revised D2 loss 0.3209
+CE=0.2554 KL=0.6110
+Step 26/66 | task 625 | revised D2 loss 0.3443
+CE=0.2337 KL=0.3668
+Step 27/66 | task 627 | revised D2 loss 0.2670
+CE=0.3631 KL=0.7011
+Step 28/66 | task 629 | revised D2 loss 0.4476
+CE=0.2438 KL=0.4614
+Step 29/66 | task 746 | revised D2 loss 0.2982
+CE=0.2040 KL=0.3993
+Step 30/66 | task 775 | revised D2 loss 0.2528
+CE=0.2372 KL=0.5901
+Step 31/66 | task 743 | revised D2 loss 0.3254
+CE=0.2341 KL=0.5708
+Step 32/66 | task 637 | revised D2 loss 0.3182
+CE=0.2905 KL=0.6605
+Step 33/66 | task 726 | revised D2 loss 0.3830
+CE=0.1614 KL=0.3731
+Step 34/66 | task 770 | revised D2 loss 0.2143
+CE=0.1416 KL=0.3159
+Step 35/66 | task 751 | revised D2 loss 0.1852
+CE=0.3074 KL=0.6862
+Step 36/66 | task 737 | revised D2 loss 0.4021
+CE=0.2144 KL=0.4862
+Step 37/66 | task 766 | revised D2 loss 0.2823
+CE=0.2178 KL=0.4542
+Step 38/66 | task 639 | revised D2 loss 0.2769
+CE=0.1968 KL=0.4400
+Step 39/66 | task 607 | revised D2 loss 0.2576
+CE=0.1567 KL=0.3362
+Step 40/66 | task 752 | revised D2 loss 0.2016
+CE=0.1569 KL=0.3878
+Step 41/66 | task 767 | revised D2 loss 0.2146
+CE=0.2470 KL=0.4547
+Step 42/66 | task 616 | revised D2 loss 0.2989
+CE=0.2599 KL=0.6391
+Step 43/66 | task 741 | revised D2 loss 0.3547
+CE=0.1823 KL=0.3775
+Step 44/66 | task 736 | revised D2 loss 0.2311
+CE=0.1630 KL=0.2710
+Step 45/66 | task 784 | revised D2 loss 0.1900
+CE=0.2744 KL=0.4195
+Step 46/66 | task 742 | revised D2 loss 0.3107
+CE=0.2294 KL=0.4014
+Step 47/66 | task 610 | revised D2 loss 0.2724
+CE=0.3322 KL=0.5142
+Step 48/66 | task 787 | revised D2 loss 0.3777
+CE=0.2051 KL=0.5577
+Step 49/66 | task 632 | revised D2 loss 0.2933
+CE=0.3242 KL=0.6474
+Step 50/66 | task 614 | revised D2 loss 0.4050
+CE=0.1202 KL=0.3700
+Step 51/66 | task 778 | revised D2 loss 0.1827
+CE=0.3096 KL=0.5452
+Step 52/66 | task 624 | revised D2 loss 0.3685
+CE=0.1712 KL=0.6338
+Step 53/66 | task 740 | revised D2 loss 0.2868
+CE=0.2000 KL=0.4113
+Step 54/66 | task 641 | revised D2 loss 0.2528
+CE=0.1770 KL=0.3391
+Step 55/66 | task 731 | revised D2 loss 0.2175
+CE=0.0467 KL=0.1464
+Step 56/66 | task 635 | revised D2 loss 0.0716
+CE=0.2065 KL=0.3460
+Step 57/66 | task 786 | revised D2 loss 0.2414
+CE=0.2134 KL=0.4411
+Step 58/66 | task 758 | revised D2 loss 0.2704
+CE=0.0925 KL=0.3135
+Step 59/66 | task 724 | revised D2 loss 0.1478
+CE=0.2840 KL=0.7341
+Step 60/66 | task 732 | revised D2 loss 0.3965
+CE=0.1219 KL=0.3781
+Step 61/66 | task 733 | revised D2 loss 0.1859
+CE=0.1604 KL=0.4429
+Step 62/66 | task 779 | revised D2 loss 0.2310
+CE=0.3073 KL=0.8897
+Step 63/66 | task 628 | revised D2 loss 0.4529
+CE=0.1984 KL=0.3863
+Step 64/66 | task 608 | revised D2 loss 0.2454
+CE=0.1436 KL=0.4495
+Step 65/66 | task 764 | revised D2 loss 0.2201
+CE=0.1836 KL=0.3445
+Step 66/66 | task 757 | revised D2 loss 0.2238
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Saved revised D2 adapter to results/D2_revised_adapter_2595255
+Mean training revised D2 loss: 0.3318

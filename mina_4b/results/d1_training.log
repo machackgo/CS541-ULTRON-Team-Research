@@ -1,0 +1,143 @@
+srun: job 2594362 queued and waiting for resources
+srun: job 2594362 has been allocated resources
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  12%|█▏        | 46/398 [00:00<00:00, 358.89it/s]Loading weights:  21%|██        | 82/398 [00:00<00:01, 161.11it/s]Loading weights:  26%|██▌       | 104/398 [00:00<00:02, 133.81it/s]Loading weights:  30%|███       | 120/398 [00:00<00:02, 130.92it/s]Loading weights:  34%|███▍      | 135/398 [00:00<00:02, 116.26it/s]Loading weights:  37%|███▋      | 148/398 [00:01<00:02, 112.06it/s]Loading weights:  41%|████      | 162/398 [00:01<00:02, 116.28it/s]Loading weights:  44%|████▍     | 175/398 [00:01<00:02, 105.48it/s]Loading weights:  47%|████▋     | 188/398 [00:01<00:01, 108.90it/s]Loading weights:  50%|█████     | 200/398 [00:01<00:01, 110.13it/s]Loading weights:  53%|█████▎    | 212/398 [00:01<00:01, 96.83it/s] Loading weights:  56%|█████▌    | 223/398 [00:01<00:01, 98.83it/s]Loading weights:  60%|█████▉    | 238/398 [00:01<00:01, 103.57it/s]Loading weights:  63%|██████▎   | 249/398 [00:02<00:01, 102.74it/s]Loading weights:  66%|██████▌   | 262/398 [00:02<00:01, 102.95it/s]Loading weights:  69%|██████▉   | 274/398 [00:02<00:01, 99.71it/s] Loading weights:  72%|███████▏  | 285/398 [00:02<00:01, 98.16it/s]Loading weights:  74%|███████▍  | 295/398 [00:02<00:01, 98.07it/s]Loading weights:  78%|███████▊  | 309/398 [00:02<00:00, 99.76it/s]Loading weights:  80%|████████  | 319/398 [00:02<00:00, 81.36it/s]Loading weights:  84%|████████▍ | 336/398 [00:03<00:00, 100.47it/s]Loading weights:  88%|████████▊ | 352/398 [00:03<00:00, 109.56it/s]Loading weights:  91%|█████████▏| 364/398 [00:03<00:00, 109.82it/s]Loading weights:  94%|█████████▍| 376/398 [00:03<00:00, 105.45it/s]Loading weights:  97%|█████████▋| 387/398 [00:03<00:00, 106.20it/s]Loading weights: 100%|██████████| 398/398 [00:03<00:00, 114.05it/s]
+/home/<user>/verlx/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py:3303: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.
+  warnings.warn(
+/home/<user>/verlx/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py:3195: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 33,030,144 || all params: 4,055,498,240 || trainable%: 0.8145
+CE=0.2610 KL=1.7714
+Step 1/66 | task 756 | D1 loss 0.6386
+CE=0.1808 KL=1.1268
+Step 2/66 | task 739 | D1 loss 0.4173
+CE=0.2028 KL=1.2929
+Step 3/66 | task 762 | D1 loss 0.4753
+CE=0.3203 KL=1.7584
+Step 4/66 | task 611 | D1 loss 0.6798
+CE=0.2108 KL=1.0358
+Step 5/66 | task 745 | D1 loss 0.4171
+CE=0.2242 KL=0.8559
+Step 6/66 | task 723 | D1 loss 0.3821
+CE=0.2938 KL=0.7345
+Step 7/66 | task 728 | D1 loss 0.4040
+CE=0.3346 KL=0.7870
+Step 8/66 | task 643 | D1 loss 0.4477
+CE=0.3499 KL=0.6741
+Step 9/66 | task 744 | D1 loss 0.4310
+CE=0.3237 KL=0.6945
+Step 10/66 | task 772 | D1 loss 0.4164
+CE=0.3304 KL=0.3878
+Step 11/66 | task 735 | D1 loss 0.3448
+CE=0.5043 KL=0.5497
+Step 12/66 | task 759 | D1 loss 0.5156
+CE=0.4830 KL=0.5677
+Step 13/66 | task 785 | D1 loss 0.5041
+CE=0.3856 KL=0.4188
+Step 14/66 | task 619 | D1 loss 0.3939
+CE=0.5115 KL=0.4404
+Step 15/66 | task 606 | D1 loss 0.4938
+CE=0.4731 KL=0.4271
+Step 16/66 | task 618 | D1 loss 0.4616
+CE=0.4377 KL=0.6091
+Step 17/66 | task 725 | D1 loss 0.4806
+CE=0.3357 KL=0.3985
+Step 18/66 | task 730 | D1 loss 0.3514
+CE=0.2472 KL=0.4306
+Step 19/66 | task 623 | D1 loss 0.2931
+CE=0.3206 KL=0.5693
+Step 20/66 | task 605 | D1 loss 0.3828
+CE=0.3416 KL=0.6253
+Step 21/66 | task 602 | D1 loss 0.4126
+CE=0.2127 KL=0.4451
+Step 22/66 | task 771 | D1 loss 0.2708
+CE=0.4176 KL=0.7974
+Step 23/66 | task 604 | D1 loss 0.5126
+CE=0.2020 KL=0.3624
+Step 24/66 | task 754 | D1 loss 0.2421
+CE=0.2962 KL=0.5069
+Step 25/66 | task 748 | D1 loss 0.3489
+CE=0.2852 KL=0.6171
+Step 26/66 | task 625 | D1 loss 0.3682
+CE=0.3025 KL=0.4935
+Step 27/66 | task 627 | D1 loss 0.3503
+CE=0.3562 KL=0.6792
+Step 28/66 | task 629 | D1 loss 0.4369
+CE=0.1944 KL=0.4525
+Step 29/66 | task 746 | D1 loss 0.2589
+CE=0.2504 KL=0.4386
+Step 30/66 | task 775 | D1 loss 0.2974
+CE=0.2527 KL=0.4249
+Step 31/66 | task 743 | D1 loss 0.2957
+CE=0.4567 KL=0.6460
+Step 32/66 | task 637 | D1 loss 0.5040
+CE=0.3252 KL=0.5664
+Step 33/66 | task 726 | D1 loss 0.3855
+CE=0.2564 KL=0.5500
+Step 34/66 | task 770 | D1 loss 0.3298
+CE=0.2030 KL=0.3042
+Step 35/66 | task 751 | D1 loss 0.2283
+CE=0.3749 KL=0.7052
+Step 36/66 | task 737 | D1 loss 0.4575
+CE=0.1849 KL=0.4137
+Step 37/66 | task 766 | D1 loss 0.2421
+CE=0.3434 KL=0.6157
+Step 38/66 | task 639 | D1 loss 0.4115
+CE=0.3263 KL=0.4879
+Step 39/66 | task 607 | D1 loss 0.3667
+CE=0.2259 KL=0.3322
+Step 40/66 | task 752 | D1 loss 0.2524
+CE=0.2165 KL=0.4720
+Step 41/66 | task 767 | D1 loss 0.2804
+CE=0.3894 KL=0.6132
+Step 42/66 | task 616 | D1 loss 0.4453
+CE=0.3665 KL=0.6709
+Step 43/66 | task 741 | D1 loss 0.4426
+CE=0.2737 KL=0.4288
+Step 44/66 | task 736 | D1 loss 0.3125
+CE=0.2133 KL=0.3514
+Step 45/66 | task 784 | D1 loss 0.2478
+CE=0.3859 KL=0.4545
+Step 46/66 | task 742 | D1 loss 0.4031
+CE=0.3129 KL=0.5499
+Step 47/66 | task 610 | D1 loss 0.3722
+CE=0.3518 KL=0.5051
+Step 48/66 | task 787 | D1 loss 0.3901
+CE=0.3287 KL=0.5287
+Step 49/66 | task 632 | D1 loss 0.3787
+CE=0.3225 KL=0.4761
+Step 50/66 | task 614 | D1 loss 0.3609
+CE=0.2393 KL=0.4954
+Step 51/66 | task 778 | D1 loss 0.3033
+CE=0.3683 KL=0.5205
+Step 52/66 | task 624 | D1 loss 0.4064
+CE=0.3004 KL=0.5936
+Step 53/66 | task 740 | D1 loss 0.3737
+CE=0.2341 KL=0.4570
+Step 54/66 | task 641 | D1 loss 0.2898
+CE=0.1748 KL=0.3075
+Step 55/66 | task 731 | D1 loss 0.2079
+CE=0.2147 KL=0.4048
+Step 56/66 | task 635 | D1 loss 0.2622
+CE=0.2578 KL=0.4981
+Step 57/66 | task 786 | D1 loss 0.3179
+CE=0.2339 KL=0.4957
+Step 58/66 | task 758 | D1 loss 0.2994
+CE=0.3127 KL=0.5670
+Step 59/66 | task 724 | D1 loss 0.3763
+CE=0.3635 KL=0.6713
+Step 60/66 | task 732 | D1 loss 0.4405
+CE=0.1637 KL=0.3619
+Step 61/66 | task 733 | D1 loss 0.2133
+CE=0.2543 KL=0.4647
+Step 62/66 | task 779 | D1 loss 0.3069
+CE=0.3026 KL=0.6789
+Step 63/66 | task 628 | D1 loss 0.3967
+CE=0.2208 KL=0.3870
+Step 64/66 | task 608 | D1 loss 0.2623
+CE=0.3146 KL=0.5403
+Step 65/66 | task 764 | D1 loss 0.3711
+CE=0.2861 KL=0.4786
+Step 66/66 | task 757 | D1 loss 0.3342
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Saved D1 adapter to results/D1_adapter_2594362
+Mean training D1 loss: 0.3742

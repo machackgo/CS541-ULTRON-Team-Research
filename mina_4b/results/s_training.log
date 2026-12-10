@@ -1,0 +1,77 @@
+srun: job 2593999 queued and waiting for resources
+srun: job 2593999 has been allocated resources
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 19945.19it/s]
+/home/<user>/verlx/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py:3303: FutureWarning: `is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.
+  warnings.warn(
+/home/<user>/verlx/.venv/lib/python3.14/site-packages/transformers/modeling_utils.py:3195: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 33,030,144 || all params: 4,055,498,240 || trainable%: 0.8145
+Step 1/66 | task 756 | CE 0.2610
+Step 2/66 | task 739 | CE 0.1790
+Step 3/66 | task 762 | CE 0.1880
+Step 4/66 | task 611 | CE 0.2801
+Step 5/66 | task 745 | CE 0.1695
+Step 6/66 | task 723 | CE 0.1552
+Step 7/66 | task 728 | CE 0.1907
+Step 8/66 | task 643 | CE 0.2117
+Step 9/66 | task 744 | CE 0.1743
+Step 10/66 | task 772 | CE 0.1744
+Step 11/66 | task 735 | CE 0.1657
+Step 12/66 | task 759 | CE 0.2417
+Step 13/66 | task 785 | CE 0.2172
+Step 14/66 | task 619 | CE 0.1476
+Step 15/66 | task 606 | CE 0.2378
+Step 16/66 | task 618 | CE 0.2214
+Step 17/66 | task 725 | CE 0.1915
+Step 18/66 | task 730 | CE 0.1653
+Step 19/66 | task 623 | CE 0.1883
+Step 20/66 | task 605 | CE 0.1468
+Step 21/66 | task 602 | CE 0.1605
+Step 22/66 | task 771 | CE 0.1310
+Step 23/66 | task 604 | CE 0.2342
+Step 24/66 | task 754 | CE 0.0960
+Step 25/66 | task 748 | CE 0.1418
+Step 26/66 | task 625 | CE 0.1221
+Step 27/66 | task 627 | CE 0.1549
+Step 28/66 | task 629 | CE 0.1758
+Step 29/66 | task 746 | CE 0.0947
+Step 30/66 | task 775 | CE 0.1220
+Step 31/66 | task 743 | CE 0.1193
+Step 32/66 | task 637 | CE 0.2089
+Step 33/66 | task 726 | CE 0.1711
+Step 34/66 | task 770 | CE 0.0719
+Step 35/66 | task 751 | CE 0.1091
+Step 36/66 | task 737 | CE 0.2009
+Step 37/66 | task 766 | CE 0.0848
+Step 38/66 | task 639 | CE 0.1851
+Step 39/66 | task 607 | CE 0.1823
+Step 40/66 | task 752 | CE 0.1192
+Step 41/66 | task 767 | CE 0.1277
+Step 42/66 | task 616 | CE 0.2128
+Step 43/66 | task 741 | CE 0.1720
+Step 44/66 | task 736 | CE 0.1370
+Step 45/66 | task 784 | CE 0.1172
+Step 46/66 | task 742 | CE 0.2005
+Step 47/66 | task 610 | CE 0.1425
+Step 48/66 | task 787 | CE 0.1631
+Step 49/66 | task 632 | CE 0.1664
+Step 50/66 | task 614 | CE 0.1733
+Step 51/66 | task 778 | CE 0.1411
+Step 52/66 | task 624 | CE 0.1824
+Step 53/66 | task 740 | CE 0.1483
+Step 54/66 | task 641 | CE 0.1316
+Step 55/66 | task 731 | CE 0.0702
+Step 56/66 | task 635 | CE 0.1104
+Step 57/66 | task 786 | CE 0.1467
+Step 58/66 | task 758 | CE 0.0778
+Step 59/66 | task 724 | CE 0.1734
+Step 60/66 | task 732 | CE 0.2037
+Step 61/66 | task 733 | CE 0.0873
+Step 62/66 | task 779 | CE 0.1472
+Step 63/66 | task 628 | CE 0.1088
+Step 64/66 | task 608 | CE 0.1135
+Step 65/66 | task 764 | CE 0.1641
+Step 66/66 | task 757 | CE 0.1479
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Saved S adapter to results/S_adapter_2593999
+Mean training CE: 0.1600

@@ -51,6 +51,6 @@ The model cards give the exact loading code: NF4 double quantisation, BF16 compu
 ## 5. Teammates' models
 | Track | Author | Status |
 |---|---|---|
-| 4B S, D1 and revised-D2 adapters (LoRA r 16 on `Qwen/Qwen3-4B-Thinking-2507`) | Mina Fahmy | **Not published yet.** The author shared the adapters with the team lead (about 130 MB each). They are published only with her permission, on her own account or in this collection, as she prefers |
+| 4B S, D1 and revised-D2 adapters (LoRA r 16 on `Qwen/Qwen3-4B-Thinking-2507`) | Mina Fahmy | **Not published yet. Ready to upload.** The three `adapter_model.safetensors` files (126 MiB each; sha256 prefixes S `8ff4a54c`, D1 `5a945b91`, revised D2 `6b6b5363`) are safetensors, with valid PEFT configs for `Qwen/Qwen3-4B-Thinking-2507`. The permission she gave covers project code, so the weights are uploaded only after she confirms that model weights are included. Configs and run manifests: [`mina_4b/results/`](mina_4b/results/) |
 | 0.6B and 1.7B adapters | Janhavi Gajanan Belnekar | Not available to the team. Her counts are as reported |
 | Distilled Qwen2.5-Coder-1.5B (efficiency pilot) | Sandhia Maheshwari | On the course cluster; not released |

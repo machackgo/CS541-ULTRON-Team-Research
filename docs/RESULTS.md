@@ -7,10 +7,10 @@ All numbers are counts. Results are compared only within a track and never poole
 | Track | Source in this repository | Verification level |
 |---|---|---|
 | 27B (10 CodeContests tasks, exploratory) | `mubashir_27b/reports/ULTRON_Exploratory_Report_public.pdf`; `mubashir_27b/docs/RESULTS_AND_STATUS.md` | Graded by the team's sandboxed grader from archived evidence |
-| 4B T0/S/D1 | `results/T0_S_D1_metrics.json` in [Mina's repository](https://github.com/minakfahmy/verl-x-termination-distillation), `*_evaluation*.jsonl` | Re-graded independently from the saved outputs. Natural-stop counts were rechecked from the files on 2026-12-09. |
-| 4B revised D2 | `results/d2_revised_evaluation.jsonl` in [Mina's repository](https://github.com/minakfahmy/verl-x-termination-distillation); the summary `D2_revised_metrics.json` is in her shared package (not public) | As reported by the author. Not re-graded with the common grader. |
-| 1.7B / 0.6B | `README.md` in Janhavi's course code package (not public) | As reported by the author. Raw outputs not available. |
-| Efficiency pilot | `README.md` in [Sandhia's repository](https://github.com/Sandhia21/d1); her repository `evaluation/s_vs_d1/metrics.json` | Author's archived measurements. Correctness not scored. |
+| 4B T0/S/D1 | [`mina_4b/results/T0_S_D1_metrics.json`](../mina_4b/results/T0_S_D1_metrics.json), `*_evaluation*.jsonl` | Re-graded independently from the saved outputs. Natural-stop counts were rechecked from the files on 2026-12-09. |
+| 4B revised D2 | [`mina_4b/results/d2_revised_evaluation.jsonl`](../mina_4b/results/d2_revised_evaluation.jsonl); summary [`D2_revised_metrics.json`](../mina_4b/results/D2_revised_metrics.json) | As reported by the author. Not re-graded with the common grader. |
+| 1.7B / 0.6B | [`janhavi_0.6b_1.7b/README.md`](../janhavi_0.6b_1.7b/README.md) | As reported by the author. Raw outputs not available. |
+| Efficiency pilot | [`sandhia_d1/evaluation/s_vs_d1/metrics.json`](../sandhia_d1/evaluation/s_vs_d1/metrics.json) | Author's archived measurements. Correctness not scored. |
 
 ## Counts
 | Track | Arm | Natural | U | F | Premature | Gap |

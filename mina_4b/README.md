@@ -1,4 +1,4 @@
-> **Code location.** Mina Fahmy's code is **not copied** into this public repository. It is in the author's own repository, https://github.com/minakfahmy/verl-x-termination-distillation (branch/commit `4b-termination-distillation_Mina_Fahmy` @ `1921e0eb`). That repository has no licence file yet, so the author keeps all rights. File paths below refer to it. The complete code is also included in the course's private academic submission. It will be added here once the author chooses a licence and approves redistribution.
+> **Code location.** Mina Fahmy's code and results are **in this directory**, copied byte-for-byte from her repository https://github.com/minakfahmy/verl-x-termination-distillation (branch `4b-termination-distillation_Mina_Fahmy` @ `1921e0eb`). Extra result files from her shared packages are in `results/` (see [`PROVENANCE.md`](PROVENANCE.md)). **Publication permission.** The author gave the team lead permission to publish this project code in this repository (reported by the team lead, 2026-12-09). No licence has been chosen, so the author keeps copyright. The repository's Apache-2.0 licence does **not** apply to this directory.
 
 # Mina Fahmy: 4B termination-aware distillation (Qwen3-4B-Thinking-2507)
 
@@ -24,7 +24,7 @@
 
 `compare_final.py` wrote `results/final_tasks.json` (the 50 shared tasks) and fixed the shared evaluation protocol that Janhavi's track reuses. It was first used for an earlier development comparison. The other scripts (`first_run.py`, `compare_v1_development.py`, `compare_v2.py`, `compare_models.py`, `generate_teacher*.py`, `train_lora*.py`, `closure_metrics.py`) are her earlier development steps.
 
-## Results (counts of 50; `results/T0_S_D1_metrics.json` and `results/d2_revised_evaluation.jsonl` in her repository; the summary `D2_revised_metrics.json` is in her shared package)
+## Results (counts of 50; `results/T0_S_D1_metrics.json` and `results/d2_revised_evaluation.jsonl` and [`results/D2_revised_metrics.json`](results/D2_revised_metrics.json))
 | Arm | Natural | U | F | Premature | Gap |
 |---|---:|---:|---:|---:|---:|
 | T0 | 5 | 2 | 36 | 3 | 34 |
