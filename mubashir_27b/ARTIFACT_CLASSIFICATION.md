@@ -191,3 +191,18 @@ No credential, key or token file exists in any of these sources. The gitleaks fi
     - generic `login-0N` names and `example.org` test hosts;
     - two file-size columns in a data provenance table;
     - `--account=$SBATCH_ACCOUNT` placeholders.
+
+## Update of 2026-12-09: open training and teacher-scoring launchers
+
+On the owner's instruction to publish the full permitted 27B workflow, the general training and teacher-scoring computation was separated from the registered study's protocol gates. Details and the equivalence check are in [`TRAINING_27B.md`](TRAINING_27B.md).
+
+- **PUBLIC-NEW:**
+  - `verlx_harness/kd/diag_schema5.py`, reclassified from PRIVATE-ACADEMIC. It is a pure numerical self-check with no digest, item or record, and the released adapters were trained with it.
+  - the open launchers `tools/kd_train_open.py` and `tools/kd_teacher_open.py`, with their job templates and tests;
+  - the frozen hyperparameter file.
+- **Unchanged (PRIVATE-ACADEMIC):**
+  - the original launchers, `kd_train.py`, `kd_teacher*.py` and `kd_research.py`;
+  - the protocol modules: calibration, qualification, release and research rules.
+
+  They stay private until the owner formally closes the registered study.
+- **Test count:** the library suite is now 506 tests (505 + 1 skipped), up from 501.

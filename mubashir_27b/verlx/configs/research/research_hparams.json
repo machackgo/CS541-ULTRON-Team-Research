@@ -1,0 +1,21 @@
+{
+ "lam": 0.75,
+ "tau": 1.0,
+ "close_id": 248069,
+ "close_weight": 1.0,
+ "close_bce": 0.0,
+ "lr": 1e-05,
+ "warmup_steps": 0,
+ "total_steps": 295,
+ "micro_batch": 1,
+ "accum": 1,
+ "max_grad_norm": 1.0,
+ "seed": 0,
+ "epochs": 1,
+ "eval_every": 50,
+ "save_every": 10,
+ "chunk_positions": 1024,
+ "offload_activations": true,
+ "kbit_prep": "lowmem",
+ "placement": "split2h"
+}

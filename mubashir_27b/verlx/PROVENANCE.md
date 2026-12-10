@@ -137,3 +137,15 @@ Files present in both places keep the reviewed export version above. `verlx/` no
 - The GPU tools need the cluster and the models.
 
 **Test command (unchanged).** `python -m unittest discover -s tests` gives 501 tests, OK, 1 skipped (Linux-only).
+
+## Additions of 2026-12-09 (open launchers)
+
+| File | Source | Change |
+|---|---|---|
+| `verlx_harness/kd/diag_schema5.py` | graded deploy `kd/p78-b8-integ` (`52b167e`); identical on `kd/p81-d2pilot-PROPOSAL` | none (byte-identical). Stdlib only; no digest, item or record. Reclassified from PRIVATE-ACADEMIC to PUBLIC-NEW because the released adapters were trained with it |
+| `verlx_harness/kd/trainer.py` | as before | the three export stubs that disabled schema 5 were replaced by the graded deploy's lines; the trainer now differs from `52b167e` in comments and one status string only |
+| `tools/kd_train_open.py` | derived from `tools/kd_train.py` (`52b167e`, `train` path) | new file: loader, store checks and teacher lookup copied unchanged; the registered study's protocol gates left out (see `../TRAINING_27B.md`) |
+| `tools/kd_teacher_open.py` | derived from `tools/kd_teacher.py` (`kd/p58-lead` `557d3b8`, `verify` and `score`) | new file: `verify` and the attestation check copied unchanged; the qualification, approval and sealed-study clearance gates left out |
+| `configs/research/research_hparams.json` | the study's frozen hyperparameter file | none (sha256 `e344ef19e1f0c605a4f7dafed6d481de84ac697cf21b79d1554f5f6fb4efbb0a`) |
+| `slurm/kd_train_open.sbatch`, `slurm/kd_teacher_open.sbatch` | new templates | no site identifiers |
+| `tests/test_kd_open_launchers.py` | new | released run identities; CPU end-to-end score and train |

@@ -81,9 +81,11 @@ DIAG_TOLERANCES = {"noise_ratio_max": 3.0,           # residual / round-off pred
                    "noise_ref_scale": NOISE_REF_SCALE,
                    "status": "FROZEN for lam = 0.5 only, after independent review (limits stated above)"}
 DIAG_SCHEMA = 3
-# EXPERIMENTAL schema 5 (kd/diag_schema5.py, an opt-in diagnostic proposal) is NOT part of the portfolio export, so
-# only schema 3 is accepted here; the schema-5 code paths below are unreachable in this export.
-DIAG_SCHEMAS = (3,)
+# Schema 5 (kd/diag_schema5.py, amendment B's noise-aware self-check) is an opt-in per-trainer choice, diag_schema=5
+# with grad_diagnostics "full". Default 3. The released 27B S, D1 and D2-pilot adapters were trained with schema 5
+# (their KD_IDENTITY.json records diag_schema 5). Restored in this tree on 2026-12-09 from the graded deploy
+# (kd/p78-b8-integ 52b167e), where these code paths are identical.
+DIAG_SCHEMAS = (3, 5)
 FROZEN_MAX_GRAD_NORM = 1.0        # Phase 5 calibration rule (independent review fee381e2 section 4): never raised to hide dominance
 STEP_LOG_FIELDS = ("step", "arm", "tokens", "lr", "ce", "kd", "loss", "grad_norm", "clip_threshold", "clip_coef",
                    "clipped", "finite", "run_sha256", "manifest_sha256", "lam", "grad_diagnostics", "prev_sha256")
@@ -593,8 +595,7 @@ class DistillTrainer:
         chosen BEFORE any extra pass from K = 1 quantities (lazy K). Gradients and every RNG are restored exactly
         afterwards, so the update stays bit-identical. Every input of diag_schema5.problem is logged, so the decision
         can be re-scored from the log alone."""
-        raise TrainerError("diag schema 5 is not part of the portfolio export")
-        S5 = None  # noqa: F841  (unreachable in the export)
+        from . import diag_schema5 as S5
         lam = self.cfg.lam
         sq = lambda g: math.sqrt(sum(float((x * x).sum()) for x in g))          # noqa: E731
         ref_diff = sq([r - x for r, x in zip(g_ref, g_ce)])
@@ -1136,7 +1137,8 @@ def diag_problem(diag: dict, mode: str) -> str | None:
         if not diag.get("grad_norm_teacher"):
             return "teacher gradient norm is zero"
         if diag.get("grad_diag_schema") == 5:            # EXPERIMENTAL schema 5: replaces the schema-3 rule
-            return "diag schema 5 is not part of the portfolio export (fail closed)"
+            from . import diag_schema5 as S5
+            return S5.problem(*schema5_inputs(diag))
         return selfcheck_problem(diag.get("grad_selfcheck_rel"), diag.get("grad_selfcheck_teacher_rel"),
                                  diag.get("grad_selfcheck_noise_ratio"))
     return None

@@ -7,10 +7,42 @@ WPI CS/DS 541 Deep Learning, Fall 2026 (Prof. Murai) · Team ULTRON
 |---|---|
 | **Authors** | **Mohammed Mubashir Uddin Faraz** (team lead, 27B track) · **Mina Fahmy** (4B track) · **Janhavi Gajanan Belnekar** (0.6B and 1.7B tracks) · **Sandhia Maheshwari** (distillation-efficiency track) |
 | **Final report** | Submitted to the course (co-authored; not redistributed here). The public 27B reports are in [`mubashir_27b/reports/`](mubashir_27b/reports/) |
-| **27B code (public)** | [`mubashir_27b/`](mubashir_27b/): the full public 27B code, a superset of the original release [ULTRON-VERLX](https://github.com/machackgo/ULTRON-VERLX) that the report cites |
+| **27B code (public)** | [`mubashir_27b/`](mubashir_27b/): the public 27B code, including the training and teacher-scoring workflow ([`TRAINING_27B.md`](mubashir_27b/TRAINING_27B.md)); a superset of the original release [ULTRON-VERLX](https://github.com/machackgo/ULTRON-VERLX) that the report cites |
 | **Models** | [Models and downloads](#models-and-downloads-hugging-face) · [Model inventory](#8-models) · [Hugging Face collection](https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termination-aware-distillation) |
 | **Artifact index** | [`PUBLICATION_AND_ARTIFACT_INVENTORY.md`](PUBLICATION_AND_ARTIFACT_INVENTORY.md): every code, model, report and record, its location and visibility, and instructor access to private material · [`mubashir_27b/ARTIFACT_CLASSIFICATION.md`](mubashir_27b/ARTIFACT_CLASSIFICATION.md): which 27B research files are public or private, and why |
-| **This repository** | Curated team submission snapshot with a fresh history, imported from the earlier public release [CS541-ULTRON-Final-Project](https://github.com/machackgo/CS541-ULTRON-Final-Project) @ `d5b07c6` ([`PROVENANCE.md`](PROVENANCE.md)). Public research release: the complete 27B implementation (Apache-2.0), team documentation, and every member's findings with credit. Teammates' code is **linked** to their own repositories, not copied, until they choose a licence |
+| **This repository** | Curated team submission snapshot with a fresh history, imported from the earlier public release [CS541-ULTRON-Final-Project](https://github.com/machackgo/CS541-ULTRON-Final-Project) @ `d5b07c6` ([`PROVENANCE.md`](PROVENANCE.md)). Public research release: the public 27B implementation (Apache-2.0), team documentation, and every member's findings with credit. Teammates' code is **linked** to their own repositories, not copied, until they choose a licence |
+
+## FOR CS541 GRADING — COMPLETE PROJECT ARTIFACTS
+
+**Start here:** [`REPORT_ARTIFACT_MAP.md`](REPORT_ARTIFACT_MAP.md) maps every result in the final report to its code, data, result file and model, with links. Everything below opens without logging in, unless it is marked otherwise.
+
+| What | Where | Access |
+|---|---|---|
+| **This repository** (canonical) | <https://github.com/machackgo/CS541-ULTRON-Team-Research> | Public |
+| **Models** | [Hugging Face collection](https://huggingface.co/collections/MOHDMUBASHIR/ultron-verl-x-termination-aware-distillation) · [`MODEL_RELEASES.md`](MODEL_RELEASES.md) (exact revisions and direct file links) | Public; one checkpoint archive is gated |
+| **27B code** (Mohammed Mubashir Uddin Faraz) | [`mubashir_27b/`](mubashir_27b/): distillation library, trainer, teacher scoring, evaluation harness, grader, sandbox, statistics, tests | Public (Apache-2.0) |
+| **27B training and teacher-scoring workflow** | [`mubashir_27b/TRAINING_27B.md`](mubashir_27b/TRAINING_27B.md): the open launchers [`kd_train_open.py`](mubashir_27b/verlx/tools/kd_train_open.py) and [`kd_teacher_open.py`](mubashir_27b/verlx/tools/kd_teacher_open.py), the [frozen hyperparameters](mubashir_27b/verlx/configs/research/research_hparams.json) and the job templates. They reproduce the run identity of each released adapter | Public |
+| **4B code and results** (Mina Fahmy) | [minakfahmy/verl-x-termination-distillation, branch `4b-termination-distillation_Mina_Fahmy`](https://github.com/minakfahmy/verl-x-termination-distillation/tree/4b-termination-distillation_Mina_Fahmy): 23 Python scripts and 9 result files. The [`mina_4b/`](mina_4b/) folder here holds only documentation | Public (author's repository). Her 3 adapters: not published yet; awaiting her permission |
+| **Efficiency-pilot code and results** (Sandhia Maheshwari) | [Sandhia21/d1](https://github.com/Sandhia21/d1): pipeline, tests, [`evaluation/s_vs_d1/`](https://github.com/Sandhia21/d1/tree/main/evaluation/s_vs_d1). The [`sandhia_d1/`](sandhia_d1/) folder here holds only documentation | Public (author's repository). Her trained model: on the course cluster, not released. Code correctness was never measured |
+| **0.6B / 1.7B code** (Janhavi Gajanan Belnekar) | Her code package is in the private team repository. The [`janhavi_0.6b_1.7b/`](janhavi_0.6b_1.7b/) folder here holds only documentation | Private: on request (below). Her raw outputs and adapters were never provided, so her numbers are **as reported by the author** |
+| **Results and evidence** | [`docs/RESULTS.md`](docs/RESULTS.md) · [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md) · public 27B reports in [`mubashir_27b/reports/`](mubashir_27b/reports/) | Public |
+| **Tests** | 806 CPU tests: Stage 1 harness 289, toy demo 11, distillation library 506. Commands: [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) | Public |
+
+**Private or restricted, and why**
+
+| Item | Why it is not public | Access |
+|---|---|---|
+| Original 27B study launchers and protocol modules | They encode digests of the registered K = 2 study's sealed decision rules, and that evaluation has not been run | On request |
+| 27B training rows, teacher score stores, training logs, dev task items, per-task grade files | Run records of the registered study; hidden tests | On request |
+| Janhavi's code package | Her consent to public redistribution is pending | On request |
+| Mina's adapters, Sandhia's model | Their authors' consent is pending | From the authors |
+| Held-out evaluation pool, K = 2 records, signing log | Sealed evaluation and custody material | Not shared. The K = 2 evaluation produced **no result** |
+
+**Instructor access to private material.** Prof. Murai can ask the team lead, Mohammed Mubashir Uddin Faraz, through the course. Two routes:
+- read access to the private team repository `machackgo/CS541-ULTRON-Final-Project-Private`, which needs the instructor's GitHub username;
+- the private 27B academic package (original launchers, protocol modules, internal tests and run records, with restricted items removed), sent directly.
+
+Full list: [`PUBLICATION_AUDIT.md`](PUBLICATION_AUDIT.md).
 
 ## Research team
 | | Member | Track | Main contributions | GitHub |
