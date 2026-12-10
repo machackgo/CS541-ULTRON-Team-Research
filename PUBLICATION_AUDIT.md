@@ -41,13 +41,13 @@ Experiment-by-experiment detail: [`REPORT_ARTIFACT_MAP.md`](REPORT_ARTIFACT_MAP.
 | 27B intermediate optimizer checkpoints (79 GB, pickles) | Faraz | PUBLIC, gated (manual approval) | Hugging Face |
 | K = 2 run records and adapters | Faraz | RESTRICTED | Private Hugging Face archive |
 | Research run-record archive | Faraz | PRIVATE (owner) | Private Hugging Face archive. Contains environment files, so it is not publishable as a whole |
-| 4B S, D1 and revised-D2 adapters (about 130 MB each) | Fahmy | PRIVATE (awaiting the author's permission) | Her shared package |
-| 0.6B/1.7B adapters | Belnekar | MISSING | Not provided |
-| Distilled Qwen2.5-Coder-1.5B | Maheshwari | Not released | Course cluster |
+| 4B S, D1 and revised-D2 adapters (126 MiB each, safetensors) | Fahmy | PUBLIC (with her permission; no licence) | [ULTRON-4B-Mina](https://huggingface.co/MOHDMUBASHIR/ULTRON-4B-Mina); hashes verified after anonymous download |
+| 0.6B/1.7B adapters | Belnekar | MISSING | Never provided; searched the team repositories, her package, the team lead's Mac and e-mail, and Hugging Face |
+| Distilled Qwen2.5-Coder-1.5B | Maheshwari | Not released | In her own cluster account; no permission for weights yet |
 
 ## Checks run on 2026-12-09
 - **Secrets:** gitleaks found none in this repository. Key-pattern, personal-identifier and cluster-identifier scans: no findings, apart from a secret-scrubbing regex and generic folder names.
 - **Restricted material:** none present. No held-out pool, K = 2 record, signing log, seed commitment, credential, checkpoint or weight file is in this repository.
 - **Tests:** 806 CPU tests pass (Stage 1 289, toy demo 11, distillation library 506; 13 skipped).
 - **Links:** every relative link resolves. The GitHub and Hugging Face URLs used here, including the report's cited model revisions, return HTTP 200 anonymously, except the gated checkpoints repository (401, by design).
-- **Teammates' rights:** teammates' code is published with their permission, as reported by the team lead. No teammate model weights are published. Mina's adapters await her confirmation for weights.
+- **Teammates' rights:** teammates' code is published with their permission, as reported by the team lead. Mina's adapter weights are published with her permission. No other teammate weights are available or authorized.

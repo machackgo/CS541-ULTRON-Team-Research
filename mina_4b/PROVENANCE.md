@@ -25,7 +25,7 @@ The packages' scripts and result files that are also in her repository are byte-
 ## Not included
 | Item | Why |
 |---|---|
-| The three adapters' weights (`adapter_model.safetensors`, about 126 MiB each; sha256 prefixes S `8ff4a54c`, D1 `5a945b91`, D2 `6b6b5363`) | The permission covers project code. Publishing model weights needs her separate confirmation. They are ready to upload to Hugging Face once she confirms |
+| The three adapters' weights (`adapter_model.safetensors`, 126 MiB each; sha256 prefixes S `8ff4a54c`, D1 `5a945b91`, D2 `6b6b5363`) | Too large for git. Published on Hugging Face instead, with her permission: [ULTRON-4B-Mina](https://huggingface.co/MOHDMUBASHIR/ULTRON-4B-Mina), commit `9e5e01a7`, byte-identical to her package |
 | Teacher-score tensors (`*.pt`) | Pickle files, which can execute code when loaded |
 | Tokenizer and chat-template copies in the adapter folders | Unchanged copies of the public base model's files |
 
