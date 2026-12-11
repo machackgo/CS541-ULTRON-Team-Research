@@ -448,8 +448,5 @@ Authors' original commit histories are in their own repositories (linked above a
 - **Teammates' code** is in `mina_4b/`, `janhavi_0.6b_1.7b/` and `sandhia_d1/`, published with each author's permission. No licence has been chosen, so each author keeps copyright. Each directory's `PROVENANCE.md` records its source and any change.
 - **Teammates' models:** Mina's three adapters are public in [ULTRON-4B-Mina](https://huggingface.co/MOHDMUBASHIR/ULTRON-4B-Mina), with her permission; she keeps copyright. Janhavi's weights are unavailable. Sandhia's model is not published ([`MODEL_RELEASES.md`](MODEL_RELEASES.md)).
 - **Data:** MBPP, MBPP+, CodeContests (CC-BY-4.0) and CodeSearchNet are public benchmarks under their own licences. No sealed or held-out evaluation material is included.
-- **AI assistance:**
-  - AI coding assistants were used, under the team lead's direction and review, to develop the 27B code and to draft this documentation from the members' own code and reports.
-  - The course-required AI-use disclosure for the whole project is in the final report (Appendix K). Each teammate's tool use is described in their own reports.
 
 *Selected references:* Hinton et al. (2015); Kim & Rush (2016); Zelikman et al. (2022, STaR); Muennighoff et al. (2025, s1); Austin et al. (2021, MBPP); Li et al. (2022, CodeContests); Liu et al. (2023, EvalPlus); Hu et al. (2022, LoRA); Dettmers et al. (2023, QLoRA). Full bibliography in the final report.
